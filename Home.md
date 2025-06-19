@@ -7,19 +7,20 @@
 
 <hr/>
 
-<h2>🔧 Instalación local en Oracle + APEX + ORDS con HTTPS</h2>
+<details open>
+  <summary><h2>🔧 Instalación local en Oracle + APEX + ORDS con HTTPS</h2></summary>
 
-<h3>📦 Requisitos</h3>
-<ul>
-  <li>Oracle Database 23c Free</li>
-  <li>Oracle APEX 24.1</li>
-  <li>ORDS 25 standalone (Java 21 requerido)</li>
-  <li>Certificado SSL (autofirmado o válido)</li>
-  <li>OpenSSL (opcional para generar certificados)</li>
-</ul>
+  <h3>📦 Requisitos</h3>
+  <ul>
+    <li>Oracle Database 23c Free</li>
+    <li>Oracle APEX 24.1</li>
+    <li>ORDS 25 standalone (Java 21 requerido)</li>
+    <li>Certificado SSL (autofirmado o válido)</li>
+    <li>OpenSSL (opcional para generar certificados)</li>
+  </ul>
 
-<h3>📁 Estructura esperada de carpetas</h3>
-<pre>
+  <h3>📁 Estructura esperada de carpetas</h3>
+  <pre>
 C:\ords-latest\
 ├── apex\
 │   └── images\
@@ -31,48 +32,47 @@ C:\ords-latest\
 │   ├── cert.pem
 │   └── key.pem
 ├── config\
-</pre>
+  </pre>
 
-<h3>🔐 Configurar ORDS con HTTPS</h3>
-<ol>
-  <li>Copia tus certificados SSL a <code>C:\ords-latest\certs\</code></li>
-  <li>Ejecuta los siguientes comandos:
-    <pre>
+  <h3>🔐 Configurar ORDS con HTTPS</h3>
+  <ol>
+    <li>Copia tus certificados SSL a <code>C:\ords-latest\certs\</code></li>
+    <li>Ejecuta los siguientes comandos:
+      <pre>
 ords --config C:\ords-latest\config config set standalone.https.cert "C:/ords-latest/certs/cert.pem"
 ords --config C:\ords-latest\config config set standalone.https.cert.key "C:/ords-latest/certs/key.pem"
 ords --config C:\ords-latest\config config set standalone.https.port 8443
 ords --config C:\ords-latest\config config set standalone.doc.root "C:/ords-latest/apex/images"
-    </pre>
-  </li>
-</ol>
+      </pre>
+    </li>
+  </ol>
 
-<h3>🧪 Verificar prefijo de imágenes en APEX</h3>
-<p>Conéctate a la base de datos (<code>FREEPDB1</code>) y ejecuta:</p>
-<pre>
+  <h3>🧪 Verificar prefijo de imágenes en APEX</h3>
+  <p>Conéctate a la base de datos (<code>FREEPDB1</code>) y ejecuta:</p>
+  <pre>
 BEGIN
   apex_instance_admin.set_image_prefix('/i/');
   COMMIT;
 END;
-</pre>
+  </pre>
 
-<h3>🚀 Lanzar ORDS</h3>
-<pre>ords --config C:\ords-latest\config serve</pre>
+  <h3>🚀 Lanzar ORDS</h3>
+  <pre>ords --config C:\ords-latest\config serve</pre>
 
-<h3>🌐 Acceder a la aplicación</h3>
-<ul>
-  <li>Navega a <code>https://localhost:8443/ords</code> o la IP local (p.ej. <code>https://192.168.1.x:8443/ords</code>)</li>
-  <li>Acepta el certificado si es autofirmado</li>
-  <li>Verifica que el estilo cargue accediendo a:
-    <pre>https://localhost:8443/i/apex_ui.css</pre>
-  </li>
-</ul>
+  <h3>🌐 Acceder a la aplicación</h3>
+  <ul>
+    <li>Navega a <code>https://localhost:8443/ords</code> o la IP local (p.ej. <code>https://192.168.1.x:8443/ords</code>)</li>
+    <li>Acepta el certificado si es autofirmado</li>
+    <li>Verifica que el estilo cargue accediendo a:
+      <pre>https://localhost:8443/i/apex_ui.css</pre>
+    </li>
+  </ul>
 
-<h3>💡 Sugerencias extra</h3>
-<ul>
-  <li>Edita tu archivo <code>C:\Windows\System32\drivers\etc\hosts</code> para usar un alias como <code>https://apex.local</code></li>
-  <li>Recuerda abrir el puerto 8443 en el firewall local</li>
-  <li>Si el estilo no carga, asegúrate de que la carpeta <code>/i/</code> exista y contenga los archivos (css, apex, themes...)</li>
-</ul>
+  <h3>💡 Sugerencias extra</h3>
+  <ul>
+    <li>Edita tu archivo <code>C:\Windows\System32\drivers\etc\hosts</code> para usar un alias como <code>https://apex.local</code></li>
+    <li>Recuerda abrir el puerto 8443 en el firewall local</li>
+    <li>Si el estilo no carga, asegúrate
 
 
 ![Under Construction](https://raw.githubusercontent.com/far0010/TFGUBU-Fran_Arroyo/38169a42b561843195affc2220f2e8f14fee9f74/project-docs/memoria/img/underconst.jpg)
