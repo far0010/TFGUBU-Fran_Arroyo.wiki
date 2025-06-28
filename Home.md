@@ -1,13 +1,12 @@
 <h1>💼 Gestión de Contratos</h1>
 
-<p>Bienvenido al manual de usuario de la aplicación en APEX, para la Gestión de Contratos.</p>
+<p>Bienvenido al manual de usuario de la aplicación en APEX, para la Gestión de Contratos GeNomIn.</p>
 
 <h2>🧭 Manual de Usuario</h2>
-<!-- Aquí puedes enlazar secciones, screenshots o guías de uso -->
 
 <hr/>
 
-<details open>
+<details>
   <summary><h2>🔧 Instalación local en Oracle + APEX + ORDS con HTTPS</h2></summary>
 
   <h3>📦 Requisitos</h3>
@@ -72,7 +71,45 @@ END;
   <ul>
     <li>Edita tu archivo <code>C:\Windows\System32\drivers\etc\hosts</code> para usar un alias como <code>https://apex.local</code></li>
     <li>Recuerda abrir el puerto 8443 en el firewall local</li>
-    <li>Si el estilo no carga, asegúrate
+    <li>Si el estilo no carga, asegúrate que la ruta de imágenes sea accesible y correcta.</li> </ul> </details>
+
+<hr/>
+
+<details> <summary><h2>📝 Uso de la aplicación GeNomIn</h2></summary>
+
+<h3>🔐 Inicio de sesión</h3> <p>Accede con tu usuario y contraseña.</p> 
+   <p><em><img src="https://raw.githubusercontent.com/far0010/TFGUBU-Fran_Arroyo/main/project-docs/memoria/img/ima1_Log.png"     alt="Pantalla de inicio de sesión" width="300"/></em></p>
+
+<h3>🏠 Menú de Inicio</h3> <p>Al iniciar sesión, accederás al menú principal de la aplicación. </p> 
+<p><em><img src="https://raw.githubusercontent.com/far0010/TFGUBU-Fran_Arroyo/main/project-docs/memoria/img/pantalla de inicio.png" alt="Menú principal" width="300"/></em></p>
+
+<h3>⚙️ Administración</h3> <p>Desde este módulo se gestionan elementos clave como responsables y proyectos. A continuación se describe cada submenú:</p>
+
+<h4>📌 Responsables</h4> <p><em>[Descripción]</em></p> <p><em>[imagen Responsables]</em></p>
+
+<h4>📌 Proyectos</h4> <p><em>[Descripción]</em></p> <p><em>[imagen Proyectos]</em></p>
+
+<h3>📅 Convocatorias</h3> <p>Este módulo permite gestionar convocatorias activas. Cada sección incluye descripción e imagen correspondiente:</p>
+
+<h4>Mantenimiento</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
+
+<h4>Solicitante</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
+
+<h3>📄 Contrato</h3> <p>Desde esta sección se pueden gestionar contratos mediante las siguientes acciones:</p>
+
+<h4>Crear</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
+
+<h4>Renovación</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
+
+<h4>Renuncia</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
+
+<h3>📊 Informes</h3> <p>El módulo de informes permite obtener información clave del sistema:</p>
+
+<h4>Nómina-mes</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
+
+<h4>Vencimientos</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
+
+</details>
 
 
 ![Under Construction](https://raw.githubusercontent.com/far0010/TFGUBU-Fran_Arroyo/38169a42b561843195affc2220f2e8f14fee9f74/project-docs/memoria/img/underconst.jpg)
