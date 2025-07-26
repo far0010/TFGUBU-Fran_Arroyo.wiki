@@ -76,48 +76,7 @@ END;
 <hr/>
 
 <details> <summary><h2>📝 Uso de la aplicación GeNomIn</h2></summary>
+📘 **Manual de Usuario (PDF)**  
+Puedes consultar el manual para la versión MPV, haciendo clic en el siguiente enlace:  
+[Ver guía de uso v10.pdf](../blob/main/project-docs/memoria/guia%20de%20uso%20v10.pdf)
 
-<h3>🔐 Inicio de sesión</h3> <p>Accede con tu usuario y contraseña.</p> 
-   <p><em><img src="https://raw.githubusercontent.com/far0010/TFGUBU-Fran_Arroyo/main/project-docs/memoria/img/ima1_Log.png"     alt="Pantalla de inicio de sesión" width="300"/></em></p>
-
-<h3>🏠 Menú de Inicio</h3> <p>Al iniciar sesión, accederás al menú principal de la aplicación. </p> 
-<p><em><img src="https://raw.githubusercontent.com/far0010/TFGUBU-Fran_Arroyo/main/project-docs/memoria/img/pantalla de inicio.png" alt="Menú principal" width="300"/></em></p>
-
-<h3>⚙️ Administración</h3> <p>Desde este módulo se gestionan elementos clave como responsables y proyectos. A continuación se describe cada submenú:</p>
-
-<h4>📌 Responsables</h4> <p><em>Desde este menú podremos gestionar los responsables de los proyectos, modificarlos, crearlos y suprimirlos</em></p> <p><em><img src="https://github.com/far0010/TFGUBU-Fran_Arroyo/blob/main/project-docs/memoria/img/ima2_Resp.png" alt="Responsables" width="300"/>
-<img src="https://github.com/far0010/TFGUBU-Fran_Arroyo/blob/main/project-docs/memoria/img/ima2_Resp2.png" alt="Responsables" width="300"/>
-</em></p>
-
-<h4>📌 Proyectos</h4> <p><em>Al igual que en el caso anterior desde esta opción podremos gestionar los proyecto que están asignados a un responsable</em></p> <p><em><img src="https://github.com/far0010/TFGUBU-Fran_Arroyo/blob/main/project-docs/memoria/img/ima3_Proy.png" alt="Proyectos" width="300"/></em></p>
-
-<h3>📅 Convocatorias</h3> <p>Este módulo permite gestionar convocatorias activas. Cada sección incluye descripción e imagen correspondiente:</p>
-
-<h4>Mantenimiento</h4> <p><em>En este menú podremos gestionar las convocatorias, abrir las y modificarlas asociándolas a un proyecto, indicando error si excede de la duración del mismo y en todo caso avisando del tiempo restante</em></p> 
-<p><em><img src="https://github.com/far0010/TFGUBU-Fran_Arroyo/blob/main/project-docs/memoria/img/ima3_Conv1.png" alt="Convocatorias" width="300"/>
-<img src="https://github.com/far0010/TFGUBU-Fran_Arroyo/blob/main/project-docs/memoria/img/ima3_Conv2.png" alt="Convocatorias" width="300"/>
-</em></p>
-
-<h4>Solicitante</h4> <p><em>Aquí podremos ir incluyendo los solicitantes de las convocatorias, verificando el sistema si tienen la titulación suficiente al seleccionar la convocatoria, o si esta, está cerrada</em></p> 
-<p><em><img src="https://github.com/far0010/TFGUBU-Fran_Arroyo/blob/main/project-docs/memoria/img/ima4_Sol.png" alt="Solicitante" width="300"/>
-<img src="https://github.com/far0010/TFGUBU-Fran_Arroyo/blob/main/project-docs/memoria/img/ima4_Sol1.png" alt="Solicitante" width="300"/>
-</em></p>
-
-<h3>📄 Contrato</h3> <p>Desde esta sección se pueden gestionar contratos mediante las siguientes acciones:</p>
-
-<h4>Crear</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
-
-<h4>Renovación</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
-
-<h4>Renuncia</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
-
-<h3>📊 Informes</h3> <p>El módulo de informes permite obtener información clave del sistema:</p>
-
-<h4>Nómina-mes</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
-
-<h4>Vencimientos</h4> <p><em>[Descripción]</em></p> <p><em>[imagen]</em></p>
-
-</details>
-
-
-![Under Construction](https://raw.githubusercontent.com/far0010/TFGUBU-Fran_Arroyo/38169a42b561843195affc2220f2e8f14fee9f74/project-docs/memoria/img/underconst.jpg)
