@@ -75,9 +75,14 @@ END;
 
 <hr/>
 
-<details> <summary><h2>📝 Uso de la aplicación GeNomIn</h2></summary>
-📘 **Manual de Usuario (PDF)**  
-Puedes consultar el manual para la versión MPV haciendo clic en el siguiente enlace:  
-[Ver guía de uso v10.pdf](https://github.com/far0010/TFGUBU-Fran_Arroyo/blob/main/project-docs/memoria/guia%20de%20uso%20v10.pdf)
+<details>
+  <summary>📝 <strong>Uso de la aplicación GeNomIn</strong></summary>
+  <p>
+    📘 <a href="https://github.com/far0010/TFGUBU-Fran_Arroyo/raw/main/project-docs/memoria/guia%20de%20uso%20v10.pdf" target="_blank">Ver guía de uso v10.pdf</a> — Manual completo en PDF
+  </p>
+</details>
+
+
+
 
 
