@@ -78,7 +78,7 @@ END;
 <details>
   <summary>📝 <strong>Uso de la aplicación GeNomIn</strong></summary>
   <p>
-    📘 <a href="https://github.com/far0010/TFGUBU-Fran_Arroyo/blob/main/project-docs/memoria/guia%20de%20uso%20v12.pdf" target="_blank">Ver guía de uso v10.pdf</a> — Manual completo en PDF
+    📘 <a href="https://github.com/far0010/TFGUBU-Fran_Arroyo/blob/main/project-docs/memoria/guia%20de%20uso%20v12.pdf" target="_blank">Ver guía de uso v12.pdf</a> — Manual completo en PDF
   </p>
 </details>
 
